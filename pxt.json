@@ -1,0 +1,13 @@
+{
+    "name": "minecraft-builds",
+    "description": "Castles and houses in three sizes, with a Christmas theme",
+    "dependencies": {
+        "core": "*",
+        "builder": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "preferredEditor": "tsprj"
+}
